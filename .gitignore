@@ -1,0 +1,25 @@
+# Godot and generated Windows output
+.godot/
+*.exe
+*.pck
+*.zip
+*.log
+*.jsonl
+*.tmp
+*.pyc
+__pycache__/
+*.blend[0-9]*
+export_credentials.cfg
+.env
+.env.*
+hands-v*.cfg
+/电脑验收/
+/历史版本/
+/试戴记录/*
+!/试戴记录/真人试戴与反馈表.md
+个人报告/
+*.pem
+*.pfx
+*.key
+.DS_Store
+Thumbs.db

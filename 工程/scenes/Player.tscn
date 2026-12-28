@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[node name="Player" type="XROrigin3D"]
+
+[node name="Head" type="XRCamera3D" parent="."]
+near = 0.024
+far = 100.0

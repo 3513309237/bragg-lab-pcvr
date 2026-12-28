@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/SampleBay.gd" id="bay"]
+[ext_resource type="PackedScene" path="res://assets/models/LoadRack.glb" id="rack"]
+[ext_resource type="PackedScene" path="res://assets/models/LoadSlide.glb" id="rails"]
+[ext_resource type="PackedScene" path="res://assets/models/Guard.glb" id="guard"]
+[ext_resource type="PackedScene" path="res://assets/models/TransferCar.glb" id="car"]
+[ext_resource type="PackedScene" path="res://assets/models/SampleCassette.glb" id="sample"]
+[ext_resource type="PackedScene" path="res://assets/models/OnKey.glb" id="on"]
+[ext_resource type="PackedScene" path="res://assets/models/OffKey.glb" id="off"]
+
+[node name="SampleBay" type="Node3D"]
+script = ExtResource("bay")
+
+[node name="SampleRack" parent="." instance=ExtResource("rack")]
+
+[node name="Tracks" parent="." instance=ExtResource("rails")]
+
+[node name="SlidingGuard" parent="." instance=ExtResource("guard")]
+position = Vector3(0, 1.511, -0.551)
+
+[node name="Handle" type="Marker3D" parent="SlidingGuard"]
+position = Vector3(-0.205, 0, 0.073)
+
+[node name="PowerOn" parent="." instance=ExtResource("on")]
+position = Vector3(-0.002, 1.047, -0.397)
+
+[node name="PowerOff" parent="." instance=ExtResource("off")]
+position = Vector3(0.112, 1.047, -0.397)
+
+[node name="Slot" type="Marker3D" parent="."]
+position = Vector3(0, 1.345, -0.675)
+
+[node name="Car" parent="." instance=ExtResource("car")]
+position = Vector3(0, 1.345, -0.675)
+
+[node name="Cassette" parent="." instance=ExtResource("sample")]
+position = Vector3(-0.551, 1.111, -0.462)

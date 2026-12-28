@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/EditorGuide.gd" id="preview"]
+
+[ext_resource type="Script" path="res://scenes/Transition.gd" id="ride"]
+
+[node name="BeamRide" type="Node3D"]
+script = ExtResource("ride")
+
+[node name="EntrySurface" type="Node3D" parent="."]
+position = Vector3(0, 1.52, 0)
+
+[node name="LatticePreview" type="Node3D" parent="EntrySurface"]
+script = ExtResource("preview")
+view_kind = 1
+
+[node name="BeamVolume" type="Node3D" parent="."]
+position = Vector3(0, 1.52, 0)
+
+[node name="Approach" type="Marker3D" parent="."]
+position = Vector3(0, 1.52, 11.5)

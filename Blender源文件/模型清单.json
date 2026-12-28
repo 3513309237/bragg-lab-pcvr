@@ -1,0 +1,332 @@
+{
+  "Source": {
+    "godotOrigin": [
+      -0.667,
+      1.345,
+      -1.04
+    ],
+    "meshes": 30,
+    "triangles": 19952,
+    "glb_bytes": 691528
+  },
+  "Goniometer": {
+    "godotOrigin": [
+      0,
+      1.345,
+      -1.2864
+    ],
+    "meshes": 19,
+    "triangles": 25372,
+    "glb_bytes": 763476
+  },
+  "SampleStage": {
+    "godotOrigin": [
+      0,
+      1.345,
+      -1.04
+    ],
+    "meshes": 9,
+    "triangles": 2744,
+    "glb_bytes": 108528
+  },
+  "Detector": {
+    "godotOrigin": [
+      0,
+      1.345,
+      -1.04
+    ],
+    "meshes": 24,
+    "triangles": 21824,
+    "glb_bytes": 616360
+  },
+  "Handwheel": {
+    "godotOrigin": [
+      -0.245,
+      1.06,
+      -0.444
+    ],
+    "meshes": 18,
+    "triangles": 24344,
+    "glb_bytes": 810416
+  },
+  "WheelBase": {
+    "godotOrigin": [
+      -0.245,
+      1.06,
+      -0.444
+    ],
+    "meshes": 6,
+    "triangles": 4768,
+    "glb_bytes": 166548
+  },
+  "Vernier": {
+    "godotOrigin": [
+      0.245,
+      1.06,
+      -0.472
+    ],
+    "meshes": 8,
+    "triangles": 9480,
+    "glb_bytes": 419816
+  },
+  "FineBase": {
+    "godotOrigin": [
+      0.245,
+      1.06,
+      -0.472
+    ],
+    "meshes": 6,
+    "triangles": 3736,
+    "glb_bytes": 98452
+  },
+  "Chassis": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 38,
+    "triangles": 33519,
+    "glb_bytes": 1591532
+  },
+  "MotorSupport": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 10,
+    "triangles": 6404,
+    "glb_bytes": 195888
+  },
+  "Hood": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 21,
+    "triangles": 9100,
+    "glb_bytes": 429320
+  },
+  "LoadRack": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 18,
+    "triangles": 8424,
+    "glb_bytes": 406828
+  },
+  "OnKey": {
+    "godotOrigin": [
+      -0.002,
+      1.047,
+      -0.397
+    ],
+    "meshes": 3,
+    "triangles": 1432,
+    "glb_bytes": 43192
+  },
+  "OffKey": {
+    "godotOrigin": [
+      0.112,
+      1.047,
+      -0.397
+    ],
+    "meshes": 3,
+    "triangles": 1820,
+    "glb_bytes": 46572
+  },
+  "TransferCar": {
+    "godotOrigin": [
+      0,
+      1.345,
+      -0.675
+    ],
+    "meshes": 4,
+    "triangles": 1316,
+    "glb_bytes": 74032
+  },
+  "LoadSlide": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 4,
+    "triangles": 1568,
+    "glb_bytes": 74068
+  },
+  "DeskStation": {
+    "godotOrigin": [
+      4.37,
+      0,
+      -1.33
+    ],
+    "meshes": 13,
+    "triangles": 10268,
+    "glb_bytes": 484956
+  },
+  "Room": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 20,
+    "triangles": 12712,
+    "glb_bytes": 732688
+  },
+  "Windows": {
+    "godotOrigin": [
+      0,
+      0,
+      -4.1
+    ],
+    "meshes": 18,
+    "triangles": 10980,
+    "glb_bytes": 554164
+  },
+  "Courtyard": {
+    "godotOrigin": [
+      0,
+      0,
+      -4.1
+    ],
+    "meshes": 22,
+    "triangles": 53224,
+    "glb_bytes": 1510480
+  },
+  "Analysis": {
+    "godotOrigin": [
+      2.2,
+      0,
+      -3.55
+    ],
+    "meshes": 36,
+    "triangles": 27672,
+    "glb_bytes": 1199036
+  },
+  "Preparation": {
+    "godotOrigin": [
+      -1.9,
+      0,
+      -3.55
+    ],
+    "meshes": 33,
+    "triangles": 26256,
+    "glb_bytes": 1136728
+  },
+  "Archive": {
+    "godotOrigin": [
+      -4.6,
+      0,
+      0.4
+    ],
+    "meshes": 8,
+    "triangles": 16208,
+    "glb_bytes": 893632
+  },
+  "Exit": {
+    "godotOrigin": [
+      4.9,
+      0,
+      1.79
+    ],
+    "meshes": 7,
+    "triangles": 1316,
+    "glb_bytes": 72660
+  },
+  "PanelMount": {
+    "godotOrigin": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 8,
+    "triangles": 4628,
+    "glb_bytes": 245660
+  },
+  "SampleCassette": {
+    "godotOrigin": [
+      -0.551,
+      1.111,
+      -0.462
+    ],
+    "meshes": 9,
+    "triangles": 4232,
+    "glb_bytes": 223216
+  },
+  "Guard": {
+    "godotOrigin": [
+      0,
+      1.511,
+      -0.551
+    ],
+    "meshes": 14,
+    "triangles": 7200,
+    "glb_bytes": 259056
+  },
+  "UltraR": {
+    "godotOrigin": [
+      0.1899999976158142,
+      1.1699999570846558,
+      0.09000000357627869
+    ],
+    "meshes": 21,
+    "triangles": 12900,
+    "glb_bytes": 386380
+  },
+  "UltraGripR": {
+    "godotOrigin": [
+      0.17299999296665192,
+      1.1679999828338623,
+      0.08500000089406967
+    ],
+    "meshes": 1,
+    "triangles": 428,
+    "glb_bytes": 24500
+  },
+  "UltraL": {
+    "godotOrigin": [
+      -0.1899999976158142,
+      1.1699999570846558,
+      0.09000000357627869
+    ],
+    "meshes": 20,
+    "triangles": 10712,
+    "glb_bytes": 278056
+  },
+  "UltraGripL": {
+    "godotOrigin": [
+      -0.17299999296665192,
+      1.1679999828338623,
+      0.08500000089406967
+    ],
+    "meshes": 1,
+    "triangles": 428,
+    "glb_bytes": 24500
+  },
+  "UltraStick": {
+    "godotOrigin": [
+      0.1999,
+      1.2055,
+      0.05
+    ],
+    "meshes": 3,
+    "triangles": 5496,
+    "glb_bytes": 271600
+  },
+  "UltraTrigger": {
+    "godotOrigin": [
+      0.19,
+      1.185,
+      0.03
+    ],
+    "meshes": 2,
+    "triangles": 1016,
+    "glb_bytes": 57192
+  }
+}
