@@ -1,0 +1,25 @@
+name: Check public source
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reject private reports, logs, editor caches and packaged executables
+        shell: bash
+        run: |
+          if git ls-files | grep -Ei '(^|/)(\.godot|\.env|\.ssh|__pycache__)(/|$)|\.(jsonl|log|exe|pck|key|pem|pfx|pyc)$|hands-v[0-9]+\.cfg$'; then
+            echo 'Remove private data and generated files from the commit.'
+            exit 1
+          fi
+          if git -c core.quotePath=false ls-files | grep -E '(^|/)(个人报告|电脑验收)(/|$)|^试戴记录/' | grep -Fvx '试戴记录/真人试戴与反馈表.md'; then
+            echo 'Only the blank feedback form belongs in this repository.'
+            exit 1
+          fi
