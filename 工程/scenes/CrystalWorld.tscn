@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/EditorGuide.gd" id="guide"]
+[ext_resource type="PackedScene" path="res://assets/models/Handwheel.glb" id="wheel"]
+[ext_resource type="PackedScene" path="res://assets/models/Vernier.glb" id="fine"]
+
+[ext_resource type="Script" path="res://scenes/CrystalWorld.gd" id="1_crystal"]
+
+[sub_resource type="QuadMesh" id="screen"]
+size = Vector2(1.90, 0.779)
+
+[sub_resource type="StandardMaterial3D" id="navy"]
+albedo_color = Color(0.035, 0.118, 0.22, 1)
+shading_mode = 0
+
+[node name="CrystalWorld" type="Node3D"]
+script = ExtResource("1_crystal")
+
+[node name="OpticalModel" type="Node3D" parent="."]
+
+[node name="Wavefronts" type="Node3D" parent="OpticalModel"]
+
+[node name="ScatteringCenters" type="Node3D" parent="OpticalModel"]
+
+[node name="Geometry" type="Node3D" parent="OpticalModel"]
+
+[node name="LatticePreview" type="Node3D" parent="."]
+position = Vector3(-1, 1.52, -2.65)
+script = ExtResource("guide")
+
+[node name="CommonObservation" type="MeshInstance3D" parent="."]
+position = Vector3(-1.45, 1.6, -10.55)
+mesh = SubResource("screen")
+material_override = SubResource("navy")
+cast_shadow = 0
+
+[node name="CloseObservation" type="Marker3D" parent="."]
+position = Vector3(-1.45, 1.6, -10.55)
+
+[node name="WheelInCrystal" type="Node3D" parent="."]
+position = Vector3(-0.27, 1.06, -0.47)
+
+[node name="Rotor" parent="WheelInCrystal" instance=ExtResource("wheel")]
+
+[node name="FineInCrystal" type="Node3D" parent="."]
+position = Vector3(0.22, 1.06, -0.47)
+
+[node name="Rotor" parent="FineInCrystal" instance=ExtResource("fine")]
+
+[node name="ConsoleRail" type="Node3D" parent="."]
+position = Vector3(0, 0.823, -0.555)

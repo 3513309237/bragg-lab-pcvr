@@ -1,0 +1,9 @@
+# Preserve the original bytes of the verified Windows and Godot files.
+* -text
+*.glb binary
+*.blend binary
+*.ttf binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.webp binary

@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Laboratory.tscn" id="1_lab"]
+
+[ext_resource type="PackedScene" path="res://assets/models/Source.glb" id="Source"]
+[ext_resource type="PackedScene" path="res://assets/models/Goniometer.glb" id="Goniometer"]
+[ext_resource type="PackedScene" path="res://assets/models/SampleStage.glb" id="SampleStage"]
+[ext_resource type="PackedScene" path="res://assets/models/Detector.glb" id="Detector"]
+[ext_resource type="PackedScene" path="res://assets/models/Handwheel.glb" id="Handwheel"]
+[ext_resource type="PackedScene" path="res://assets/models/WheelBase.glb" id="WheelBase"]
+[ext_resource type="PackedScene" path="res://assets/models/Vernier.glb" id="Vernier"]
+[ext_resource type="PackedScene" path="res://assets/models/FineBase.glb" id="FineBase"]
+
+[ext_resource type="PackedScene" path="res://assets/models/MotorSupport.glb" id="support"]
+[ext_resource type="PackedScene" path="res://scenes/InstrumentBay.tscn" id="bay"]
+
+[node name="Instrument" type="Node3D"]
+
+[node name="Support" parent="." instance=ExtResource("support")]
+
+[node name="SampleBay" parent="." instance=ExtResource("bay")]
+
+[node name="Laboratory" parent="." instance=ExtResource("1_lab")]
+
+[node name="FixedBench" type="Node3D" parent="."]
+position = Vector3(0, 0, -1.04)
+
+[node name="FixedSource" type="Node3D" parent="FixedBench"]
+position = Vector3(-0.667, 1.345, 0)
+
+[node name="CrystalTheta" type="Node3D" parent="FixedBench"]
+position = Vector3(0, 1.345, 0)
+rotation = Vector3(0, 0, 0.3141593)
+
+[node name="DetectorTwoTheta" type="Node3D" parent="FixedBench"]
+rotation = Vector3(0, 0, 0.6283185)
+position = Vector3(0, 1.345, 0)
+
+[node name="WheelAxis" type="Node3D" parent="."]
+position = Vector3(-0.245, 1.06, -0.444)
+
+[node name="FineAxis" type="Node3D" parent="."]
+position = Vector3(0.245, 1.06, -0.472)
+
+[node name="TubeAssembly" parent="FixedBench/FixedSource" instance=ExtResource("Source")]
+
+[node name="Bearing" parent="FixedBench" instance=ExtResource("Goniometer")]
+position = Vector3(0,1.345,-0.2464)
+
+[node name="Chuck" parent="FixedBench/CrystalTheta" instance=ExtResource("SampleStage")]
+
+[node name="Head" parent="FixedBench/DetectorTwoTheta" instance=ExtResource("Detector")]
+
+[node name="Rotor" parent="WheelAxis" instance=ExtResource("Handwheel")]
+
+[node name="FixedStand" parent="WheelAxis" instance=ExtResource("WheelBase")]
+
+[node name="Fine" parent="FineAxis" instance=ExtResource("Vernier")]
+
+[node name="FixedStand" parent="FineAxis" instance=ExtResource("FineBase")]

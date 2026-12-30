@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/Laboratory.gd" id="lab"]
+[ext_resource type="Shader" path="res://scenes/lab_floor.gdshader" id="floor_shader"]
+[ext_resource type="PackedScene" path="res://assets/models/Room.glb" id="Room"]
+[ext_resource type="PackedScene" path="res://assets/models/Windows.glb" id="Windows"]
+[ext_resource type="PackedScene" path="res://assets/models/Courtyard.glb" id="Courtyard"]
+[ext_resource type="PackedScene" path="res://assets/models/Analysis.glb" id="Analysis"]
+[ext_resource type="PackedScene" path="res://assets/models/Preparation.glb" id="Preparation"]
+[ext_resource type="PackedScene" path="res://assets/models/Archive.glb" id="Archive"]
+[ext_resource type="PackedScene" path="res://assets/models/Exit.glb" id="Exit"]
+[ext_resource type="PackedScene" path="res://assets/models/DeskStation.glb" id="DeskStation"]
+[ext_resource type="PackedScene" path="res://assets/models/Chassis.glb" id="Chassis"]
+[ext_resource type="PackedScene" path="res://assets/models/Hood.glb" id="Hood"]
+
+[sub_resource type="ShaderMaterial" id="floor_mat"]
+shader = ExtResource("floor_shader")
+
+[sub_resource type="PlaneMesh" id="tile"]
+size = Vector2(10, 8)
+
+[node name="Laboratory" type="Node3D"]
+script = ExtResource("lab")
+
+[node name="Room" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Room"]
+position = Vector3(0, 0, -0.1)
+material_override = SubResource("floor_mat")
+mesh = SubResource("tile")
+cast_shadow = 0
+
+[node name="Architecture" parent="Room" instance=ExtResource("Room")]
+
+[node name="Windows" parent="Room" instance=ExtResource("Windows")]
+position = Vector3(0,0,-4.1)
+
+[node name="Exterior" parent="Room" instance=ExtResource("Courtyard")]
+position = Vector3(0,0,-4.1)
+
+[node name="PrepBench" parent="Room" instance=ExtResource("Preparation")]
+position = Vector3(-1.9,0,-3.55)
+
+[node name="AnalysisBench" parent="Room" instance=ExtResource("Analysis")]
+position = Vector3(2.2,0,-3.55)
+
+[node name="Storage" parent="Room" instance=ExtResource("Archive")]
+position = Vector3(-4.6,0,0.4)
+rotation = Vector3(0, 1.5707963, 0)
+
+[node name="Exit" parent="Room" instance=ExtResource("Exit")]
+position = Vector3(4.9,0,1.79)
+rotation = Vector3(0, -1.5707963, 0)
+
+[node name="Supply" parent="Room" instance=ExtResource("DeskStation")]
+position = Vector3(4.37,0,-1.33)
+
+[node name="Enclosure" type="Node3D" parent="."]
+
+[node name="Chassis" parent="Enclosure" instance=ExtResource("Chassis")]
+
+[node name="Shield" parent="Enclosure" instance=ExtResource("Hood")]
+
+[node name="WorkLight" type="OmniLight3D" parent="Enclosure"]
+position = Vector3(-0.18, 1.885, -0.96)
+light_color = Color(0.85, 0.96, 1, 1)
+light_energy = 0.34
+omni_range = 1.42
+omni_attenuation = 1.35
+
+[node name="WindowLight" type="OmniLight3D" parent="Room"]
+position = Vector3(2.86, 2.35, -2.82)
+light_color = Color(0.68, 0.84, 1, 1)
+light_energy = 0.53
+omni_range = 5.41
+omni_attenuation = 1.0
+
+[node name="Workstations" type="OmniLight3D" parent="Room"]
+position = Vector3(-2.37, 2.61, -2.31)
+light_color = Color(1, 0.94, 0.80, 1)
+light_energy = 0.34
+omni_range = 4.62
+omni_attenuation = 1.0
